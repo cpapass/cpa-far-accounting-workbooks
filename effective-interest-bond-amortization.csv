@@ -1,0 +1,4 @@
+Year,Face_Value,Beginning_Carrying_Value,Interest_Expense_8pct,Cash_Coupon_6pct,Discount_Amortized,Ending_Carrying_Value,Remaining_Unamortized_Discount
+1,100000.00,94845.80,7587.66,6000.00,1587.66,96433.46,3566.54
+2,100000.00,96433.46,7714.68,6000.00,1714.68,98148.14,1851.86
+3,100000.00,98148.14,7851.86,6000.00,1851.86,100000.00,0.00
