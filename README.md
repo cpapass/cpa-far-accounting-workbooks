@@ -4,6 +4,8 @@ Worked, exam-accurate **Financial Accounting & Reporting (FAR)** schedules and r
 
 Maintained by [CPAPass](https://www.cpapass.ai) ([FAR Section Hub](https://www.cpapass.ai/sections/far) · [Free FAR Practice Questions](https://www.cpapass.ai/free-practice/far)).
 
+> **Free Printable Desk Reference (No Sign-Up):** Download the 4-page [CPA FAR Formula & Accounting Rules Cheat Sheet (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-far-formula-sheet.pdf) directly from CPAPass — includes ASC 842 leases, effective-interest bonds, ASC 606, EPS, cash flows, NFP/GASB rules, and official AICPA Blueprint weights.
+
 ---
 
 ## 1. ASC 842 Lessee Lease Amortization Schedule (Finance vs. Operating)
@@ -86,3 +88,14 @@ Converting **Modified Accrual (Current Financial Resources)** Governmental Funds
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
+
+---
+
+## Free Printable CPA Cheat Sheets (All 6 Sections, No Sign-Up)
+
+- **FAR (Core):** [CPA FAR Formula & Accounting Rules Cheat Sheet (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-far-formula-sheet.pdf)
+- **AUD (Core):** [CPA AUD Standards, Risk & Audit Reports Quick Reference (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-aud-quick-reference.pdf)
+- **REG (Core):** [CPA REG Tax Rules, Basis & Business Law Quick Reference (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-reg-tax-quick-reference.pdf)
+- **BAR (Discipline):** [CPA BAR Financial Analysis & Cost Accounting Formula Sheet (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-bar-formula-sheet.pdf)
+- **ISC (Discipline):** [CPA ISC SOC Reports, COSO & IT Controls Quick Reference (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-isc-quick-reference.pdf)
+- **TCP (Discipline):** [CPA TCP Tax Planning, Basis & Entity Quick Reference (4-Page PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-tcp-tax-planning-sheet.pdf)
